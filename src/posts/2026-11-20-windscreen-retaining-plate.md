@@ -12,6 +12,8 @@ So I started by taking off the windscreen. Simple enough, four nuts and bolts an
 
 {% video "videos/exterior/windscreen-off.mp4", "Wide video of the workshop showing the windscreen being unbolted from the orange Caterham and lifted clear with a second pair of hands", "Windscreen off: a helping hand required." %}
 
+Now onto the retaining plates.
+
 The left side of the car was very straightforward. Once the old bolts were out, you drop in an aluminium plate and then bolt down the retaining plate with two nuts and washers. The right hand side is really no different but the battery master cut-off gear got in the way a little. No great drama though, just a little bit of filing and it fits like a glove.
 
 {% video "videos/exterior/windscreen-retaining-plate.mp4", "Video of the retaining plates being fitted from inside the cockpit, under the scuttle", "Fitting the plates, in just over a minute." %}
