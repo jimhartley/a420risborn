@@ -2,7 +2,7 @@
 title: Windscreen retaining plate
 stage: exterior
 ---
-Subsequent to finalising the spec of my car with Caterham, there were inevitably a few changes that cropped up. One such change was that instead of just the heated windscreen, I wanted to be able to swap to a carbon aero screen and back as efficiently as possible for trackdays. The challenge with doing this is that to access the nuts that secure the screens, you have to remove various bits of trim and interior panelling. Thankfully, to overcome this, Caterham can supply these plates which, once fitted, provide a captive thread for the windscreen bolts to screw into, eliminating the need to access the old bolts inside the car.
+Subsequent to finalising the spec of my car with Caterham, there were inevitably a few changes that cropped up. One such change was that instead of just the heated windscreen, I wanted to be able to swap to a carbon aero screen and back as efficiently as possible for trackdays. The challenge with doing this is that to access the nuts that secure the screens, you have to remove various bits of trim and interior panelling. Thankfully, to overcome this, Caterham can supply these plates which, once fitted, provide a captive thread for the windscreen bolts to screw into, eliminating the need to access the old nuts inside the car.
 
 {% image "images/exterior/windscreen-retaining-plate-kit.jpg", "The retaining plate kit laid out on a steel bench: two black steel plates with captive nuts, two aluminium spacer bars stamped 36V020B, a coil of black rubber tube, and small fixings including nyloc nuts, bolts, plastic caps and press studs", "The retaining plate kit." %}
 
