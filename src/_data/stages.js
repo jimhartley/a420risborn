@@ -10,7 +10,7 @@ export default [
     description: "Fitting the engine and gearbox." },
   { slug: "drive-exhaust", name: "Drive and Exhaust", status: "not-started",
     description: "Propshaft, driveline and exhaust system." },
-  { slug: "electrics", name: "Electrics", status: "not-started",
+  { slug: "electrics", name: "Electrics", status: "in-progress",
     description: "Wiring loom, dashboard, lights and switches." },
   { slug: "rear-end", name: "Rear End", status: "not-started",
     description: "Rear suspension, axle, brakes and lights." },
