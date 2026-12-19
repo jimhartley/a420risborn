@@ -14,9 +14,13 @@ Dry fit the headlight bracket. The hook on the back fits underneath the fixing p
 
 Now the lights. Start with the indicator pod. Remove the lens by taking out the two self-tapping screws, then remove the bulb and set it aside safely. The two screws have tiny red gaskets on them; these are very easy to miss and lose, so take care. Feed the two wires from the rear of the indicator unit through the indicator pod and secure the unit to the pod with the three supplied self-tapping screws. Make sure it is all aligned so that one of the screws passes through the copper contact, creating the earth connection. Reassemble the indicator bulb and lens.
 
+{% video "videos/electrics/indicator-assembly.mp4", "Overhead video of the indicator unit being fitted into its carbon pod on the bench: lens off, wires fed through the pod, unit screwed in, then heat shrink applied with a heat gun" %}
+
 {% image "images/electrics/headlight-and-indicator-assembled.jpg", "An assembled orange headlight with its amber indicator in a trimmed carbon pod, on the black mounting arm with the wiring loom trailing from the back, lying on a wooden board" %}
 
 Now, I won’t even attempt to describe the assembly process, as 310build.com has done a superb job of that. Follow it carefully and you should be fine.
+
+{% video "videos/electrics/headlight-assembly.mp4", "Overhead video of the headlight being assembled on the bench: wiring inside the bowl, heat shrink on the loom, and the light unit refitted into the orange bowl" %}
 
 {% image "images/electrics/headlight-bracket-grommet.jpg", "Close-up of a black rubber grommet seated in a hole in the black headlight bracket, against the orange bodywork", "Grommet fully seated in the headlight bracket, so the wiring can’t chafe against the metal edge." %}
 
