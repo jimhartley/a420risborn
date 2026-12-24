@@ -238,5 +238,11 @@ main.wrap { padding-block: 2rem 4rem; }
 .prose figure img { width: auto; max-width: 100%; max-height: 75vh; margin-inline: auto; }
 .prose figcaption { text-align: center; }
 
+/* Two photos side by side ({% pair %} shortcode) */
+.prose .pair { display: flex; gap: .75rem; margin: 1.5rem 0; }
+.prose .pair figure { flex: var(--ratio) 1 0; min-width: 0; margin: 0; }
+.prose .pair figure img { width: 100%; max-height: none; }
+@media (max-width: 560px) { .prose .pair { flex-direction: column; } .prose .pair figure { flex: none; } }
+
 /* Embedded videos ({% video %} shortcode) */
 .prose figure.video video { display: block; width: 100%; max-height: 75vh; aspect-ratio: auto 16 / 9; background: #000; border-radius: var(--radius); }

@@ -66,6 +66,18 @@ export default function (eleventyConfig) {
     return caption ? `<figure>${html}<figcaption>${caption}</figcaption></figure>` : `<figure>${html}</figure>`;
   });
 
+  // Two photos side by side at equal height (stacked on phones). Captions may be "":
+  // {% pair "images/a.jpg", "Alt text A", "Caption A", "images/b.jpg", "Alt text B", "Caption B" %}
+  eleventyConfig.addShortcode("pair", async function (srcA, altA, capA, srcB, altB, capB) {
+    const figures = await Promise.all([[srcA, altA, capA], [srcB, altB, capB]].map(async ([src, alt, caption]) => {
+      const html = await picture(src, alt, { sizes: "(min-width: 760px) 400px, 100vw" });
+      const [, w] = html.match(/<img[^>]*\bwidth="(\d+)"/);
+      const [, h] = html.match(/<img[^>]*\bheight="(\d+)"/);
+      return `<figure style="--ratio: ${(w / h).toFixed(3)}">${html}${caption ? `<figcaption>${caption}</figcaption>` : ""}</figure>`;
+    }));
+    return `<div class="pair">${figures.join("")}</div>`;
+  });
+
   // Full-width banner image at the top of a page.
   eleventyConfig.addShortcode("hero", async function (src, alt) {
     const html = await picture(src, alt, { sizes: "(min-width: 1000px) 960px, 100vw", eager: true });

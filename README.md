@@ -27,6 +27,12 @@ What I did today…
 
 Put original photos in `src/images/`. They're resized to 600/1200px WebP + JPEG at build time.
 
+Two photos side by side (stacked on phones); use `""` for no caption:
+
+```markdown
+{% pair "images/a.jpg", "Alt text A", "Caption A", "images/b.jpg", "Alt text B", "Caption B" %}
+```
+
 ## Add a video
 
 Videos must be web-sized MP4s (GitHub refuses files over 100 MB; aim for under ~50 MB).
