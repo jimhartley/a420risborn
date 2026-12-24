@@ -4,7 +4,7 @@
 export default [
   { slug: "before-the-build", name: "Before the build", status: "done",
     description: "Planning, ordering, kit delivery and checking every box." },
-  { slug: "front-end", name: "Front End", status: "done",
+  { slug: "front-end", name: "Front End", status: "in-progress",
     description: "Front suspension, steering and brakes." },
   { slug: "engine-gearbox", name: "Engine & Gearbox", status: "not-started",
     description: "Fitting the engine and gearbox." },

@@ -117,7 +117,7 @@ main.wrap { padding-block: 2rem 4rem; }
 .stats div { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: .8rem 1rem; }
 .stats strong { display: block; font-size: 1.5rem; font-variant-numeric: tabular-nums; }
 .stats span { color: var(--muted); font-size: .85rem; }
-/* Progress track: the car drives left to right as stages are completed */
+/* Progress track: the car drives left to right with `progress` in src/_data/site.js */
 .track { margin-top: 1.25rem; }
 .track__car { position: relative; height: 34px; }
 .car-icon {

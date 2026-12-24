@@ -69,6 +69,7 @@ A new sub-folder becomes a new section automatically. Section names and order ar
 
 ## Update progress
 
+- Overall percentage (set by hand): `progress` in `src/_data/site.js`
 - Stage list and status (`not-started`, `in-progress`, `done`): `src/_data/stages.js`
 - Site title and car spec: `src/_data/site.js`
 - About page: `src/about.md`
